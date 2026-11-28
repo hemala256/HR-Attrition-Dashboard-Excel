@@ -23,4 +23,4 @@ An interactive Excel dashboard that analyzes employee attrition to find the fact
 - `HR_Attrition_Project.xlsx`: the pivot tables and the final dashboard
 
 ## Dashboard Preview
-![HR Attrition Dashboard] (hr_dashboard.png)
+! [HR Attrition Dashboard](hr_dashboard.png)
